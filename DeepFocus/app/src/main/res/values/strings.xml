@@ -1,0 +1,4 @@
+<resources>
+    <string name="app_name">DeepFocus</string>
+    <string name="blocker_description">Detects which app is open so DeepFocus can block your chosen apps during a focus session. No screen content is read or sent anywhere.</string>
+</resources>
